@@ -76,6 +76,9 @@ epoch.ai对benchmark进行第三方质量检测（[epoch.ai/benchmarks/search?re
 - NeMo Evaluator SDK（[NVIDIA-NeMo/Evaluator: Open-source library for scalable, reproducible evaluation of AI models and benchmarks.](https://github.com/NVIDIA-NeMo/Evaluator)）
 
   NVIDIA 开源的大模型评测 SDK，可在统一框架下对任意兼容 API 的模型进行大规模、可复现的 benchmark 评测。
+- AI Model Comparison Benchmarks Guide（[aimodelcomparison.net/benchmarks](https://aimodelcomparison.net/benchmarks)）
+
+  面向开发者的大模型评测基准方法论与榜单解读指南，涵盖 MMLU-Pro、GPQA、SWE-bench、LMArena 等核心评测的衡量维度、局限性与读榜要点。
 
 ## Coding Benchmarks
 
