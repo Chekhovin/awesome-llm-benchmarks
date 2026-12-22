@@ -76,6 +76,9 @@ epoch.aiではベンチマークの第三者品質検証も実施している（
 - NeMo Evaluator SDK（[NVIDIA-NeMo/Evaluator: Open-source library for scalable, reproducible evaluation of AI models and benchmarks.](https://github.com/NVIDIA-NeMo/Evaluator)）
 
     NVIDIAがオープンソースとして公開した大規模言語モデル評価用SDK。統一されたフレームワーク下で、任意のAPI互換モデルに対して大規模かつ再現性の高いベンチマーク評価を実施できる。
+- AI Model Comparison Benchmarks Guide（[aimodelcomparison.net/benchmarks](https://aimodelcomparison.net/benchmarks)）
+
+    MMLU-Pro、GPQA、SWE-bench、LMArena などの主要な大規模言語モデル評価ベンチマークについて、測定対象・注意点・リーダーボードの読み方を解説するガイド。
 
 ## コーディングベンチマーク
 

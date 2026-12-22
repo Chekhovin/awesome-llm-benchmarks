@@ -76,6 +76,9 @@ epoch.ai conducts third-party quality assessments of benchmarks ([epoch.ai/bench
 - NeMo Evaluator SDK ([NVIDIA-NeMo/Evaluator: Open-source library for scalable, reproducible evaluation of AI models and benchmarks.](https://github.com/NVIDIA-NeMo/Evaluator))
 
     An open-source SDK developed by NVIDIA for evaluating large models; it enables large-scale, reproducible benchmarking of any model compatible with standard APIs within a unified framework.
+- AI Model Comparison Benchmarks Guide ([aimodelcomparison.net/benchmarks](https://aimodelcomparison.net/benchmarks))
+
+    A methodology guide explaining what major LLM benchmarks (MMLU-Pro, GPQA, SWE-bench, LMArena, and more) actually measure, their common caveats, and how to read leaderboard scores across models.
 
 ## Coding Benchmarks
 
